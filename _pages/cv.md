@@ -11,11 +11,11 @@ redirect_from:
 
 Education
 ======
-* Ph.D in HKUST, 2024  
+* Ph.D in HKUST, February 2024 – Present  
 Advised by Prof. [Zili Meng](https://zilimeng.com/).
-* M.Eng. in Tsinghua University, 2019-2022  
+* M.Eng. in Tsinghua University, September 2019 – June 2022  
 Advised by Prof. [Fengyuan Ren](https://nns.cs.tsinghua.edu.cn/personal/renfy/renfy.html).
-* B.Eng. in Hangzhou Dianzi University, 2015-2019  
+* B.Eng. in Hangzhou Dianzi University, September 2015 – June 2019  
 Advised by Prof. [Jianhui Zhang](https://jhzhang.cn/), Prof. [Xundong Wu](https://scholar.google.com.hk/citations?hl=zh-CN&user=IJ-S8dMAAAAJ), Prof. [Qing Wu](https://www.hdu.edu.cn/2017/0816/c662a34739/page.htm).
 
 Work Experiences
