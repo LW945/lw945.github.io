@@ -9,11 +9,11 @@ redirect_from:
 
 He is currently a PhD candidate in HKUST ECE, advised by Prof. [Zili Meng](https://zilimeng.com/).
 
-He received his M.Eng. in Computer Science of Technology, Tsinghua University, advised by Prof. [Fengyuan Ren](https://nns.cs.tsinghua.edu.cn/personal/renfy/renfy.html), and his B.Eng. in Computer Science of Technology from Hangzhou Dianzi University. His research received a Best Paper Award from Euro-Par 2022. His research interests include real-time communications (RTC), networked systems and dynamic binary translation.
+He received his M.Eng. in Computer Science of Technology, Tsinghua University, advised by Prof. [Fengyuan Ren](https://nns.cs.tsinghua.edu.cn/personal/renfy/renfy.html), and his B.Eng. in Computer Science of Technology from Hangzhou Dianzi University. His research received a Best Paper Award from Euro-Par 2022. His research in computer systems spans networked systems as well as compilers and runtimes.
 
 # Publications
 
-## Network
+## Networked Systems
 * **Wei Li**, [Zhewen Yang](https://yangzhewen.github.io/), [Hua Meng](https://huameng15.github.io/), [Zili Meng](https://zilimeng.com/),  
 [Fine-Grained Loss Recovery via Packet-Level Content-Awareness for Ultra-low-latency Video Communications](https://doi.org/10.1145/3828523.3857034),  
 ACM SIGOPS ATC 2026.
@@ -39,7 +39,7 @@ ACM SIGCOMM 2024 (Posters and Demos).
 [Asynchronous Neighbor Discovery With Unreliable Link in Wireless Mobile Networks](https://link.springer.com/article/10.1007/s12083-018-0672-y),  
 Peer-to-Peer Networking and Applications 2019.
 
-## Dynamic Binary Translation
+## Compilers and Runtimes
 * Xiangwei Meng, Chen Gao, **Wei Li**, [Fengyuan Ren](https://nns.cs.tsinghua.edu.cn/personal/renfy/renfy.html),  
 [Low-Compilation-Cost Register Allocation in LLVM-Based Binary Translation](https://dl.acm.org/doi/10.1145/3767295.3803591),  
 ACM EuroSys 2026.  
