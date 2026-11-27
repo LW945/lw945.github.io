@@ -37,6 +37,7 @@ Open Source Contributions/Bug Report
 
 Honors and Awards
 ======
+* 2024 ACM SIGCOMM Student Travel Grant
 * 2022 Euro-Par 2022 Best Paper Award
 * 2019 Top 10 Undergraduate Students in Hangzhou Dianzi University
 * 2018 The National Scholarship
