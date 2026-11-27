@@ -15,8 +15,8 @@ He received his M.Eng. in Computer Science of Technology, Tsinghua University, a
 
 ## Network
 * **Wei Li**, [Zhewen Yang](https://yangzhewen.github.io/), [Hua Meng](https://huameng15.github.io/), [Zili Meng](https://zilimeng.com/),  
-Fine-Grained Loss Recovery via Packet-Level Content-Awareness for Ultra-low-latency Video Communications,  
-ACM SIGOPS ATC 2026. (To appear)
+[Fine-Grained Loss Recovery via Packet-Level Content-Awareness for Ultra-low-latency Video Communications](https://doi.org/10.1145/3828523.3857034),  
+ACM SIGOPS ATC 2026.
 * **Wei Li**<sup>*</sup>, Yibin Shen<sup>*</sup>, [Zili Meng](https://zilimeng.com/),  
 [Demo: WiCi: Wireless Computing Infrastructure](https://dl.acm.org/doi/abs/10.1145/3789514.3796248),  
 ACM HotMobile 2026 (Posters and Demos).
